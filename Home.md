@@ -68,6 +68,10 @@ export class AppUpdate {
     }
 }
 ```
+| Decorator | Description                                                            |
+|-----------|------------------------------------------------------------------------|
+| `On`      | Adds the listener function for the event named `eventName`.            |
+| `Once`    | Adds a **one-time** listener function for the event named `eventName`. |
 
 ### `Context` decorator
 Whenever you need to handle any event data, use the `Context` decorator:
