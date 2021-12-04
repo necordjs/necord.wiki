@@ -27,8 +27,12 @@ This module provides fast and easy way for creating Discord bots and deep integr
 
 ## Installation
 
+**Node.js 16.6.0 or newer is required.**
+
 ```bash
 $ npm i necord discord.js
+$ yarn add discord.js
+$ pnpm add discord.js
 ```
 
 ## Usage
