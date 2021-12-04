@@ -1,0 +1,1 @@
+Check samples here: https://github.com/SocketSomeone/necord/tree/master/sample/01-getting-started
