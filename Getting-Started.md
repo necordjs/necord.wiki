@@ -30,3 +30,55 @@ This module provides fast and easy way for creating Discord bots and deep integr
 ```bash
 $ npm i necord discord.js
 ```
+
+## Usage
+Once the installation process is complete, we can import the `NecordModule` into the root `AppModule`:
+```typescript
+import { NecordModule } from 'necord';
+import { Module } from '@nestjs/common';
+import { Intents } from 'discord.js';
+
+@Module({
+  imports: [
+    NecordModule.forRoot({
+      token: process.env.DISCORD_TOKEN,
+      intents: [Intents.FLAGS.GUILDS, Intents.FLAGS.GUILD_MESSAGES, Intents.FLAGS.DIRECT_MESSAGES]
+    })
+  ],
+  providers: []
+})
+export class AppModule {}
+```
+
+Then create `app.update.ts` file and add `On`/`Once` decorators for handling Discord API events:
+
+```typescript
+import { Injectable, Logger } from '@nestjs/common';
+import { On, Once } from 'necord';
+
+@Injectable()
+export class AppUpdate {
+    private readonly logger = new Logger(AppUpdate.name);
+
+    public async onReady(@Context() client: Client) {
+        this.logger.log(`Bot logged in as ${client.user.username}`);
+    }
+}
+```
+
+Don't forget add `AppUpdate` to providers `AppModule`
+
+## Context
+Whenever you need to handle any event data, use the `Context` decorator:
+```typescript
+@On('messageCreate')
+public async onMessageCreate(@Context() message: Message) {
+    if (message.author.bot) return;
+
+    this.logger.log(`New message from ${message.author.username}`);
+
+    if (message.content.startsWith('!ping')) {
+        return message.reply('Pong!');
+    }
+}
+```
