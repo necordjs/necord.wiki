@@ -60,6 +60,7 @@ import { On, Once } from 'necord';
 export class AppUpdate {
     private readonly logger = new Logger(AppUpdate.name);
 
+    @Once('ready')
     public onReady(@Context() client: Client) {
         this.logger.log(`Bot logged in as ${client.user.username}`);
     }
