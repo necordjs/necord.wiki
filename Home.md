@@ -70,8 +70,8 @@ export class AppUpdate {
 ```
 | Decorator | Description                                                            |
 |-----------|------------------------------------------------------------------------|
-| `On`      | Adds the listener function for the event named `eventName`.            |
-| `Once`    | Adds a **one-time** listener function for the event named `eventName`. |
+| `On`      | Adds the listener function for the discord event.                      |
+| `Once`    | Adds a **one-time** listener function for the discord event.           |
 
 ### `Context` decorator
 Whenever you need to handle any event data, use the `Context` decorator:
