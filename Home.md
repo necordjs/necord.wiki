@@ -50,6 +50,8 @@ import { Intents } from 'discord.js';
 export class AppModule {}
 ```
 
+### `On` and `Once` decorators
+
 Then create `app.update.ts` file and add `On`/`Once` decorators for handling Discord API events:
 
 ```typescript
@@ -69,7 +71,7 @@ export class AppUpdate {
 
 Don't forget add `AppUpdate` to providers `AppModule`
 
-### Context
+### `Context` decorator
 Whenever you need to handle any event data, use the `Context` decorator:
 ```typescript
 @On('messageCreate')
