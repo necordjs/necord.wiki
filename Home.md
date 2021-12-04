@@ -87,3 +87,6 @@ public async onMessageCreate(@Context() message: Message) {
     }
 }
 ```
+## More information
+* Nest.JS - https://docs.nestjs.com/
+* Discord.JS - https://discord.js.org/
