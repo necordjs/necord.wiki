@@ -69,8 +69,6 @@ export class AppUpdate {
 }
 ```
 
-Don't forget add `AppUpdate` to providers `AppModule`
-
 ### `Context` decorator
 Whenever you need to handle any event data, use the `Context` decorator:
 ```typescript
