@@ -57,5 +57,5 @@ All that remains is to remove unused dependencies:
 ```bash
 npm un @nestjs/platform-express @types/express
 ```
-### More information
+## More information
 More information about Nest located at [Nest documentation](https://docs.nestjs.com/standalone-applications)
