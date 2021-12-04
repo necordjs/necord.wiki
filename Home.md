@@ -68,7 +68,7 @@ export class AppUpdate {
 
 Don't forget add `AppUpdate` to providers `AppModule`
 
-## Context
+### Context
 Whenever you need to handle any event data, use the `Context` decorator:
 ```typescript
 @On('messageCreate')
