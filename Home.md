@@ -20,10 +20,13 @@ This module provides fast and easy way for creating Discord bots and deep integr
 
 **Features**
 
-- Simple. Easy to use.
+- Simple. Flexible. Easy to use.
 - Ability to create custom decorators.
 - Interact with Discord (Slash Commands, Context Menus, Message Components, Listeners).
 - Full support of NestJS guards, interceptors, filters and pipes!
+
+For questions and support please use
+the [Issues](https://github.com/SocketSomeone/necord/issues/new?assignees=&labels=question&template=question.yml).
 
 ## Installation
 
@@ -36,31 +39,32 @@ $ pnpm add necord discord.js
 ```
 
 ## Usage
+
 Once the installation process is complete, we can import the `NecordModule` into the root `AppModule`:
+
 ```typescript
 import { NecordModule } from 'necord';
 import { Module } from '@nestjs/common';
 import { Intents } from 'discord.js';
 
 @Module({
-  imports: [
-    NecordModule.forRoot({
-      token: 'DISCORD_BOT_TOKEN',
-      intents: [Intents.FLAGS.GUILDS, Intents.FLAGS.GUILD_MESSAGES, Intents.FLAGS.DIRECT_MESSAGES]
-    })
-  ],
-  providers: []
+    imports: [
+        NecordModule.forRoot({
+            token: 'DISCORD_BOT_TOKEN',
+            intents: [Intents.FLAGS.GUILDS, Intents.FLAGS.GUILD_MESSAGES, Intents.FLAGS.DIRECT_MESSAGES]
+        })
+    ],
+    providers: []
 })
-export class AppModule {}
+export class AppModule {
+}
 ```
-
-### `On` and `Once` decorators
 
 Then create `app.update.ts` file and add `On`/`Once` decorators for handling Discord API events:
 
 ```typescript
 import { Injectable, Logger } from '@nestjs/common';
-import { On, Once } from 'necord';
+import { Context, On, Once } from 'necord';
 
 @Injectable()
 export class AppUpdate {
@@ -70,28 +74,28 @@ export class AppUpdate {
     public onReady(@Context() client: Client) {
         this.logger.log(`Bot logged in as ${client.user.username}`);
     }
-}
-```
-| Decorator | Description                                                            |
-|-----------|------------------------------------------------------------------------|
-| `On`      | Adds the listener function for the discord event.                      |
-| `Once`    | Adds a **one-time** listener function for the discord event.           |
 
-### `Context` decorator
-Whenever you need to handle any event data, use the `Context` decorator:
-```typescript
-@On('messageCreate')
-public async onMessageCreate(@Context() message: Message) {
-    if (message.author.bot) return;
-
-    this.logger.log(`New message from ${message.author.username}`);
-
-    if (message.content.startsWith('!ping')) {
-        return message.reply('Pong!');
+    @On('warn')
+    public onWarn(@Context() message: string) {
+        this.logger.warn(message);
     }
 }
 ```
-## More information
-* Nest JS - https://docs.nestjs.com
-* Discord JS - https://discord.js.org
-* Discord API - https://discord.com/developers/docs
+
+Whenever you need to handle any event data, use the `Context` decorator.
+
+If you want to fully dive into Necord check out these resources:
+
+* [Necord Wiki](https://github.com/SocketSomeone/necord/wiki) - Official documentation of Necord.
+* [Nest JS](https://docs.nestjs.com) - A progressive framework for creating well-architectured applications.
+* [Discord JS](https://discord.js.org) - The most powerful library for creating bots.
+* [Discord API](https://discord.com/developers/docs) - Official documentation of Discord API.
+
+## Stay in touch
+
+* Author - [Alexey Filippov](https://t.me/socketsomeone)
+* Twitter - [@SocketSomeone](https://twitter.com/SocketSomeone)
+
+## License
+
+[MIT](https://github.com/SocketSomeone/necord/blob/master/LICENSE) © [Alexey Filippov](https://github.com/SocketSomeone)
