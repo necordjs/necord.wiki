@@ -70,8 +70,6 @@ import { Client } from 'discord.js';
 @Injectable()
 export class AppUpdate {
     private readonly logger = new Logger(AppUpdate.name);
- 
-    public constructor(private readonly client: Client) {}
 
     @Once('ready')
     public onReady(@Context() client: Client) {
