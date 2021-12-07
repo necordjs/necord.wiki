@@ -96,7 +96,3 @@ If you want to fully dive into Necord check out these resources:
 
 * Author - [Alexey Filippov](https://t.me/socketsomeone)
 * Twitter - [@SocketSomeone](https://twitter.com/SocketSomeone)
-
-## License
-
-[MIT](https://github.com/SocketSomeone/necord/blob/master/LICENSE) © [Alexey Filippov](https://github.com/SocketSomeone)
