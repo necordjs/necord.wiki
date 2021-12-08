@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-    <a href='https://img.shields.io/npm/v/Nestcord'><img src="https://img.shields.io/npm/v/Nestcord" alt="NPM Version" /></a>
-    <a href='https://img.shields.io/npm/l/Nestcord'><img src="https://img.shields.io/npm/l/Nestcord" alt="NPM License" /></a>
-    <a href='https://img.shields.io/npm/dm/Nestcord'><img src="https://img.shields.io/npm/dm/Nestcord" alt="NPM Downloads" /></a>
-    <a href='https://img.shields.io/github/last-commit/SocketSomeone/Nestcord'><img src="https://img.shields.io/github/last-commit/SocketSomeone/Nestcord" alt="Last commit" /></a>
+    <a href='https://img.shields.io/npm/v/Necord'><img src="https://img.shields.io/npm/v/Necord" alt="NPM Version" /></a>
+    <a href='https://img.shields.io/npm/l/Necord'><img src="https://img.shields.io/npm/l/Necord" alt="NPM License" /></a>
+    <a href='https://img.shields.io/npm/dm/Necord'><img src="https://img.shields.io/npm/dm/Necord" alt="NPM Downloads" /></a>
+    <a href='https://img.shields.io/github/last-commit/SocketSomeone/Necord'><img src="https://img.shields.io/github/last-commit/SocketSomeone/Necord" alt="Last commit" /></a>
 </p>
 
 ## About
@@ -27,7 +27,7 @@ This module provides fast and easy way for creating Discord bots and deep integr
 - Full support of NestJS guards, interceptors, filters and pipes!
 
 For questions and support please use
-the [Issues](https://github.com/SocketSomeone/Nestcord/issues/new?assignees=&labels=question&template=question.yml).
+the [Issues](https://github.com/SocketSomeone/Necord/issues/new?assignees=&labels=question&template=question.yml).
 
 ## Installation
 
@@ -41,16 +41,16 @@ $ pnpm add nestcord discord.js
 
 ## Usage
 
-Once the installation process is complete, we can import the `NestcordModule` into the root `AppModule`:
+Once the installation process is complete, we can import the `NecordModule` into the root `AppModule`:
 
 ```typescript
-import { NestcordModule } from 'nestcord';
+import { NecordModule } from 'nestcord';
 import { Module } from '@nestjs/common';
 import { Intents } from 'discord.js';
 
 @Module({
     imports: [
-        NestcordModule.forRoot({
+        NecordModule.forRoot({
             token: 'DISCORD_BOT_TOKEN',
             intents: [Intents.FLAGS.GUILDS, Intents.FLAGS.GUILD_MESSAGES, Intents.FLAGS.DIRECT_MESSAGES]
         })
