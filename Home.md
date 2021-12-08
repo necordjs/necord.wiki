@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
-    A Discord bot framework built on top of  <a href="https://discord.js.org/#/" target="_blank">Discord.js</a> and <a href="https://nestjs.com/" target="_blank">Nest.js</a> for advanced and amazing bots.
+    A module for creating Discord bots using  <a href="https://nestjs.com/" target="_blank">NestJS</a>, based on <a href="https://discord.js.org/#/" target="_blank">Discord.js</a>.
 </p>
+
 <p align="center">
-    <a href='https://img.shields.io/npm/v/necord'><img src="https://img.shields.io/npm/v/necord" alt="NPM Version" /></a>
-    <a href='https://img.shields.io/npm/l/necord'><img src="https://img.shields.io/npm/l/necord" alt="NPM License" /></a>
-    <a href='https://img.shields.io/npm/dm/necord'><img src="https://img.shields.io/npm/dm/necord" alt="NPM Downloads" /></a>
-    <a href='https://img.shields.io/github/last-commit/SocketSomeone/necord'><img src="https://img.shields.io/github/last-commit/SocketSomeone/necord" alt="Last commit" /></a>
+    <a href='https://img.shields.io/npm/v/Nestcord'><img src="https://img.shields.io/npm/v/Nestcord" alt="NPM Version" /></a>
+    <a href='https://img.shields.io/npm/l/Nestcord'><img src="https://img.shields.io/npm/l/Nestcord" alt="NPM License" /></a>
+    <a href='https://img.shields.io/npm/dm/Nestcord'><img src="https://img.shields.io/npm/dm/Nestcord" alt="NPM Downloads" /></a>
+    <a href='https://img.shields.io/github/last-commit/SocketSomeone/Nestcord'><img src="https://img.shields.io/github/last-commit/SocketSomeone/Nestcord" alt="Last commit" /></a>
 </p>
 
 ## About
@@ -26,30 +27,30 @@ This module provides fast and easy way for creating Discord bots and deep integr
 - Full support of NestJS guards, interceptors, filters and pipes!
 
 For questions and support please use
-the [Issues](https://github.com/SocketSomeone/necord/issues/new?assignees=&labels=question&template=question.yml).
+the [Issues](https://github.com/SocketSomeone/Nestcord/issues/new?assignees=&labels=question&template=question.yml).
 
 ## Installation
 
 **Node.js 16.6.0 or newer is required.**
 
 ```bash
-$ npm i necord discord.js
-$ yarn add necord discord.js
-$ pnpm add necord discord.js
+$ npm i nestcord discord.js
+$ yarn add nestcord discord.js
+$ pnpm add nestcord discord.js
 ```
 
 ## Usage
 
-Once the installation process is complete, we can import the `NecordModule` into the root `AppModule`:
+Once the installation process is complete, we can import the `NestcordModule` into the root `AppModule`:
 
 ```typescript
-import { NecordModule } from 'necord';
+import { NestcordModule } from 'nestcord';
 import { Module } from '@nestjs/common';
 import { Intents } from 'discord.js';
 
 @Module({
     imports: [
-        NecordModule.forRoot({
+        NestcordModule.forRoot({
             token: 'DISCORD_BOT_TOKEN',
             intents: [Intents.FLAGS.GUILDS, Intents.FLAGS.GUILD_MESSAGES, Intents.FLAGS.DIRECT_MESSAGES]
         })
@@ -64,7 +65,7 @@ Then create `app.update.ts` file and add `On`/`Once` decorators for handling Dis
 
 ```typescript
 import { Injectable, Logger } from '@nestjs/common';
-import { Context, On, Once } from 'necord';
+import { Context, On, Once } from 'nestcord';
 import { Client } from 'discord.js';
 
 @Injectable()
