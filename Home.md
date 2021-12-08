@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-    <a href='https://img.shields.io/npm/v/Necord'><img src="https://img.shields.io/npm/v/Necord" alt="NPM Version" /></a>
-    <a href='https://img.shields.io/npm/l/Necord'><img src="https://img.shields.io/npm/l/Necord" alt="NPM License" /></a>
-    <a href='https://img.shields.io/npm/dm/Necord'><img src="https://img.shields.io/npm/dm/Necord" alt="NPM Downloads" /></a>
-    <a href='https://img.shields.io/github/last-commit/SocketSomeone/Necord'><img src="https://img.shields.io/github/last-commit/SocketSomeone/Necord" alt="Last commit" /></a>
+    <a href='https://img.shields.io/npm/v/necord'><img src="https://img.shields.io/npm/v/necord" alt="NPM Version" /></a>
+    <a href='https://img.shields.io/npm/l/necord'><img src="https://img.shields.io/npm/l/necord" alt="NPM License" /></a>
+    <a href='https://img.shields.io/npm/dm/necord'><img src="https://img.shields.io/npm/dm/necord" alt="NPM Downloads" /></a>
+    <a href='https://img.shields.io/github/last-commit/SocketSomeone/necord'><img src="https://img.shields.io/github/last-commit/SocketSomeone/Necord" alt="Last commit" /></a>
 </p>
 
 ## About
@@ -34,9 +34,9 @@ the [Issues](https://github.com/SocketSomeone/Necord/issues/new?assignees=&label
 **Node.js 16.6.0 or newer is required.**
 
 ```bash
-$ npm i nestcord discord.js
-$ yarn add nestcord discord.js
-$ pnpm add nestcord discord.js
+$ npm i necord discord.js
+$ yarn add necord discord.js
+$ pnpm add necord discord.js
 ```
 
 ## Usage
@@ -44,7 +44,7 @@ $ pnpm add nestcord discord.js
 Once the installation process is complete, we can import the `NecordModule` into the root `AppModule`:
 
 ```typescript
-import { NecordModule } from 'nestcord';
+import { NecordModule } from 'necord';
 import { Module } from '@nestjs/common';
 import { Intents } from 'discord.js';
 
@@ -65,7 +65,7 @@ Then create `app.update.ts` file and add `On`/`Once` decorators for handling Dis
 
 ```typescript
 import { Injectable, Logger } from '@nestjs/common';
-import { Context, On, Once } from 'nestcord';
+import { Context, On, Once } from 'necord';
 import { Client } from 'discord.js';
 
 @Injectable()
