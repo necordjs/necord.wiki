@@ -1,4 +1,4 @@
-**Useful resources**
+**Acknowledgements**
 
 * [Necord Wiki](https://github.com/SocketSomeone/necord/wiki) - Official documentation of Necord.
 * [Nest JS](https://docs.nestjs.com) - A progressive framework for creating well-architectured applications.
