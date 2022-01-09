@@ -134,9 +134,6 @@ TODO, use [Nest Guards](https://docs.nestjs.com/guards) instead [Discord Permiss
 ## Autocomplete
 TODO
 
-## Sample
-Check out [samples](https://github.com/SocketSomeone/necord/tree/master/sample/02-slash-commands) for more information!
-
 # Context Menus
 **User commands** and **message commands** are now live! These commands appear on context menus for users and messages, with more to come in the future.
 
@@ -176,9 +173,6 @@ If all goes well, you should see something like this:
 
 ![Message Command](https://i.imgur.com/AaB71Ur.png)
 
-## Sample
-Check out [samples](https://github.com/SocketSomeone/necord/tree/master/sample/03-context-menus) for more information!
-
 # Message Components
 **Message components** — we'll call them "components" moving forward—are a framework for adding interactive elements to the messages your app or bot sends. They're accessible, customizable, and easy to use.
 
@@ -207,6 +201,3 @@ public onSelectMenu(@Context() [interaction]: [SelectMenuInteraction], @Options(
     return interaction.reply({ content: `Your selected color - ${options.join(' ')}` });
 }
 ```
-
-## Sample
-Check out [samples](https://github.com/SocketSomeone/necord/tree/master/sample/04-message-components) for more information!
