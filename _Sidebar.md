@@ -1,5 +1,6 @@
 ## Introduction
 * [Home](https://github.com/SocketSomeone/necord/wiki)
+* [FAQ](https://github.com/SocketSomeone/necord/wiki/Frequently-Asked-Questions)
 
 ### Interactions
 * Slash Commands
