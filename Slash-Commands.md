@@ -1,4 +1,3 @@
-# Slash Commands
 **Slash Commands** are the new, exciting way to build and interact with bots on **Discord**. With Slash Commands, all you have to do is type `/` and you're ready to use your favorite bot. You can easily see all the commands a bot has, and validation and error handling help you get the command right the first time.
 
 ![Slash Commands](https://miro.medium.com/max/700/0*Q5CzShKq5zm3kzcv.png)
