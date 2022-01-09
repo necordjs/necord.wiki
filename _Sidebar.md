@@ -7,6 +7,9 @@
 
 ### Interactions
 * Slash Commands
+  * Permissions
+  * Options
+  * Autocomplete
 * Buttons
 * Select Menus
 
