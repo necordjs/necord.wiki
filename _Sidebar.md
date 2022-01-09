@@ -10,6 +10,8 @@
 ### Techniques
 * [Async Configuration](https://github.com/SocketSomeone/necord/wiki/Techniques#async-configuration)
 * [Standalone Application](https://github.com/SocketSomeone/necord/wiki/Techniques#standalone-applications)
+* [Necord Registry](https://github.com/SocketSomeone/necord/wiki/Techniques#necord-registry)
+* [Sharding](https://github.com/SocketSomeone/necord/wiki/Techniques#sharding)
 
 ## Contributing
 * [Contributing](https://github.com/SocketSomeone/necord/blob/master/.github/CONTRIBUTING.md)
