@@ -3,7 +3,7 @@
 * [Overview](https://github.com/SocketSomeone/necord/wiki/Overview)
 * [List of Events]()
 * [Samples](https://github.com/SocketSomeone/necord/tree/master/sample)
-* [Frequently Asked Questions](https://github.com/SocketSomeone/necord/wiki/Frequently-Asked-Questions)
+* [FAQ](https://github.com/SocketSomeone/necord/wiki/Frequently-Asked-Questions)
 * [Troubleshooting]()
 
 
