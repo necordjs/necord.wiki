@@ -7,14 +7,14 @@
 
 
 ### Interactions
-* Slash Commands
+* [Slash Commands](https://github.com/SocketSomeone/necord/wiki/Slash-Commands)
   * Permissions
   * Options
   * Autocomplete
-* Context Menus
+* [Context Menus](https://github.com/SocketSomeone/necord/wiki/Context-Menus)
   * User Command
   * Message Command
-* Message Components
+* [Message Components](https://github.com/SocketSomeone/necord/wiki/Message-Components)
   * Button
   * Select Menu
 
