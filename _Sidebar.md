@@ -7,6 +7,10 @@
 * Buttons
 * Select Menus
 
+### Techniques
+* [Async Configuration](https://github.com/SocketSomeone/necord/wiki/Techniques#async-configuration)
+* [Standalone Application](https://github.com/SocketSomeone/necord/wiki/Techniques#standalone-applications)
+
 ## Contributing
 * [Contributing](https://github.com/SocketSomeone/necord/blob/master/.github/CONTRIBUTING.md)
 * [Code of Conduct](https://github.com/SocketSomeone/necord/blob/master/.github/CODE_OF_CONDUCT.md)
