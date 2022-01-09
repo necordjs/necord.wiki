@@ -76,7 +76,7 @@ List of all built-in option decorators:
 | RoleOption        | `Role`                      |
 | MentionableOption | `GuildMember`, `User`, `Role `|
 
-## Group and Subgroups
+## Groups
 
 > For those developers looking to make more organized and complex groups of commands, look no further than subgroups and groups.
 
