@@ -14,7 +14,7 @@ Please make sure that [Node.js](https://nodejs.org/en/) (>= 16.6.0) is installed
 
 ## Setup
 
-### Installating Framework 
+### Installating Nest.js 
 
 Setting up a new project is quite simple with the [Nest CLI](https://docs.nestjs.com/cli/overview). With [npm](https://www.npmjs.com/) installed, you can create a new Nest project with the following commands in your OS terminal:
 
@@ -136,6 +136,3 @@ You can run the following command at your OS command prompt to start the applica
 ```bash
 $ npm run start
 ```
-
-## Sample
-Check out [samples](https://github.com/SocketSomeone/necord/tree/master/sample/01-getting-started) for more information!
