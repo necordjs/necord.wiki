@@ -1,18 +1,13 @@
-## First Steps
 
-In this set of articles, you'll learn the core fundamentals of Necord. To get familiar with the essential building blocks of Nest applications, we'll build a basic application.
-
-## Language
+### Language
 
 We're in love with [TypeScript](https://www.typescriptlang.org/), but above all - we love [Node.js](https://nodejs.org/en/). That's why Necord is compatible with both TypeScript and **pure JavaScript**. Necord takes advantage of the latest language features, so to use it with vanilla JavaScript we need a [Babel](https://babeljs.io/) compiler.
 
 We'll mostly use TypeScript in the examples we provide, but you can always **switch the code snippets** to vanilla JavaScript syntax (simply click to toggle the language button in the upper right hand corner of each snippet).
 
-## Prerequisites
+### Prerequisites
 
 Please make sure that [Node.js](https://nodejs.org/en/) (>= 16.6.0) is installed on your operating system.
-
-## Setup
 
 ### Installating Nest.js 
 
@@ -129,7 +124,7 @@ If all goes well, you should see something like this:
 
 ![Text Command](https://i.imgur.com/qEMm6xj.png)
 
-## Running the application
+### Running the application
 
 You can run the following command at your OS command prompt to start the application listening Discord API events:
 
