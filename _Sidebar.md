@@ -21,6 +21,7 @@
 ### Techniques
 * [Async Configuration](https://github.com/SocketSomeone/necord/wiki/Techniques#async-configuration)
 * [Standalone Application](https://github.com/SocketSomeone/necord/wiki/Techniques#standalone-applications)
+* [ContextOf]()
 * [Necord Registry](https://github.com/SocketSomeone/necord/wiki/Techniques#necord-registry)
 * [Sharding](https://github.com/SocketSomeone/necord/wiki/Techniques#sharding)
 
