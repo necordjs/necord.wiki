@@ -72,6 +72,9 @@ import { Client } from 'discord.js';
 export class AppUpdate {
     private readonly logger = new Logger(AppUpdate.name);
 
+    public constructor(private readonly client: Client) {
+    }
+
     @Once('ready')
     public onReady(@Context() [client]: ContextOf<'ready'>) {
         this.logger.log(`Bot logged in as ${client.user.username}`);
@@ -85,19 +88,3 @@ export class AppUpdate {
 ```
 
 Whenever you need to handle any event data, use the `Context` decorator.
-
-If you want to fully dive into Necord check out these resources:
-
-* [Necord Wiki](https://github.com/SocketSomeone/necord/wiki) - Official documentation of Necord.
-* [Nest JS](https://docs.nestjs.com) - A progressive framework for creating well-architectured applications.
-* [Discord JS](https://discord.js.org) - The most powerful library for creating bots.
-* [Discord API](https://discord.com/developers/docs) - Official documentation of Discord API.
-
-## Stay in touch
-
-* Author - [Alexey Filippov](https://t.me/socketsomeone)
-* Twitter - [@SocketSomeone](https://twitter.com/SocketSomeone)
-
-## License
-
-[MIT](https://github.com/SocketSomeone/necord/blob/master/LICENSE) © [Alexey Filippov](https://github.com/SocketSomeone)
