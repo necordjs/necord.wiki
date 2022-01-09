@@ -10,8 +10,9 @@
   * Permissions
   * Options
   * Autocomplete
-* Buttons
-* Select Menus
+* Message Components
+  * Buttons
+  * Select Menus
 
 ### Techniques
 * [Async Configuration](https://github.com/SocketSomeone/necord/wiki/Techniques#async-configuration)
