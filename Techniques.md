@@ -69,8 +69,8 @@ All that remains is to remove unused dependencies:
 npm un @nestjs/platform-express @types/express
 ```
 
+## Validation (WIP)
+
 ## ContextOf (WIP)
 
 ## Application Registry (WIP)
-
-## Validation (WIP)
