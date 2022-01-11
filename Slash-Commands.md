@@ -50,38 +50,6 @@ export class AppCommands {
 ```
 > You can use decorator on both method and class.
 
-## Permissions (WIP)
-Use [Nest Guards](https://docs.nestjs.com/guards) until its done
-
-## Groups
-> **💡 TIP**
->
-> For those developers looking to make more organized and complex groups of commands, look no further than subgroups and groups.
-
-Use `SlashGroup` decorators on class-level `(Group)` and method-level `(SubGroup)`:
-
-```typescript
-import { SlashGroup, SlashCommand } from 'necord';
-
-@SlashGroup('utils', 'Utils group')
-export class UtilsCommands {
-    @SlashCommand('ping', 'Ping-pong command')
-    public async onPing(...) {
-        ...
-    }
-
-    @SlashGroup('string', 'Commands with string utils')
-    @SlashCommand('length', 'Get length of your text')
-    public async onLength(...) {
-        ...
-    }
-}
-```
-
-After the registration commands, the bot will process `/utils ping` and `/utils string length` commands, like here:
-
-![Commands](https://i.imgur.com/SmljfJH.png)
-
 ## Options
 
 Use the option decorator to define a parameter in a slash command, let's create the `LengthDto` class:
@@ -131,3 +99,37 @@ List of all built-in option decorators:
 
 ## Autocomplete
 TODO
+
+## Groups
+> **💡 TIP**
+>
+> For those developers looking to make more organized and complex groups of commands, look no further than subgroups and groups.
+
+Use `SlashGroup` decorators on class-level `(Group)` and method-level `(SubGroup)`:
+
+```typescript
+import { SlashGroup, SlashCommand } from 'necord';
+
+@SlashGroup('utils', 'Utils group')
+export class UtilsCommands {
+    @SlashCommand('ping', 'Ping-pong command')
+    public async onPing(...) {
+        ...
+    }
+
+    @SlashGroup('string', 'Commands with string utils')
+    @SlashCommand('length', 'Get length of your text')
+    public async onLength(...) {
+        ...
+    }
+}
+```
+
+After the registration commands, the bot will process `/utils ping` and `/utils string length` commands, like here:
+
+![Commands](https://i.imgur.com/SmljfJH.png)
+
+## Permissions (WIP)
+Use [Nest Guards](https://docs.nestjs.com/guards) until its done
+
+Slash commands have their own permissions system, which allows you to control who has access to use which commands. Unlike the slash commands permission setting within the Discord client, you can fine-tune access to commands without preventing the selected user or role from using all commands.
