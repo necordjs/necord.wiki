@@ -63,18 +63,21 @@ import { SlashGroup, SlashCommand } from 'necord';
 
 @SlashGroup('utils', 'Utils group')
 export class UtilsCommands {
-    @SlashCommand('ping', 'Ping-Pong Command')
+    @SlashCommand('ping', 'Ping-pong command')
     public async onPing(...) {
         ...
     }
 
     @SlashGroup('string', 'Commands with string utils')
-    @SlashCommand('length', 'Get length of text')
+    @SlashCommand('length', 'Get length of your text')
     public async onLength(...) {
         ...
     }
 }
 ```
+
+After the registration commands, the bot will process `/utils ping` and `/utils string length` commands, like here:
+![Commands](https://i.imgur.com/SmljfJH.png)
 
 ## Options
 
@@ -122,8 +125,6 @@ List of all built-in option decorators:
 | ChannelOption     | `Channel`                     |
 | RoleOption        | `Role`                        |
 | MentionableOption | `GuildMember`, `User`, `Role `|
-
-After the registration commands, the bot will process `/utils ping` and `/utils string length` commands.
 
 ## Permissions
 TODO, use [Nest Guards](https://docs.nestjs.com/guards) instead [Discord Permissions](https://docs.nestjs.com/guards)
