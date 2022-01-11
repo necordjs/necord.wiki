@@ -130,5 +130,5 @@ List of all built-in option decorators:
 ## Autocomplete
 TODO
 
-## Permissions
-TODO, use [Nest Guards](https://docs.nestjs.com/guards) instead [Discord Permissions](https://docs.nestjs.com/guards)
+## Permissions (WIP)
+Use [Nest Guards](https://docs.nestjs.com/guards) until its done
