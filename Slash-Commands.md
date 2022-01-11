@@ -127,8 +127,8 @@ List of all built-in option decorators:
 | RoleOption        | `Role`                        |
 | MentionableOption | `GuildMember`, `User`, `Role `|
 
-## Permissions
-TODO, use [Nest Guards](https://docs.nestjs.com/guards) instead [Discord Permissions](https://docs.nestjs.com/guards)
-
 ## Autocomplete
 TODO
+
+## Permissions
+TODO, use [Nest Guards](https://docs.nestjs.com/guards) instead [Discord Permissions](https://docs.nestjs.com/guards)
