@@ -9,7 +9,7 @@
 ![Slash Commands](https://miro.medium.com/max/700/0*Q5CzShKq5zm3kzcv.png)
 
 
-## Setting up commands
+## Global Commands
 
 
 
@@ -25,6 +25,32 @@ export class AppCommands {
     @SlashCommand('ping', 'Ping-Pong Command')
     public async onPing(@Context() [interaction]: [CommandInteraction]) {
         return interaction.reply({ content: 'Pong!' });
+    }
+}
+```
+
+## Guild Commands
+
+## Groups
+
+> For those developers looking to make more organized and complex groups of commands, look no further than subgroups and groups.
+
+Use `SlashGroup` decorators on class-level `(Group)` and method-level `(SubGroup)`:
+
+```typescript
+import { SlashGroup, SlashCommand } from 'necord';
+
+@SlashGroup('utils', 'Utils group')
+export class UtilsCommands {
+    @SlashCommand('ping', 'Ping-Pong Command')
+    public async onPing(...) {
+        ...
+    }
+
+    @SlashGroup('string', 'Commands with string utils')
+    @SlashCommand('length', 'Get length of text')
+    public async onLength(...) {
+        ...
     }
 }
 ```
@@ -76,56 +102,7 @@ List of all built-in option decorators:
 | RoleOption        | `Role`                        |
 | MentionableOption | `GuildMember`, `User`, `Role `|
 
-## Groups
-
-> For those developers looking to make more organized and complex groups of commands, look no further than subgroups and groups.
-
-Use `SlashGroup` decorators on class-level `(Group)` and method-level `(SubGroup)`:
-
-```typescript
-import { SlashGroup, SlashCommand } from 'necord';
-
-@SlashGroup('utils', 'Utils group')
-export class UtilsCommands {
-    @SlashCommand('ping', 'Ping-Pong Command')
-    public async onPing(...) {
-        ...
-    }
-
-    @SlashGroup('string', 'Commands with string utils')
-    @SlashCommand('length', 'Get length of text')
-    public async onLength(...) {
-        ...
-    }
-}
-```
-
 After the registration commands, the bot will process `/utils ping` and `/utils string length` commands.
-
-## Automatic registering
-
-All commands specified with Necord can be composited and automatically registered in Discord, just update `NecordModule`
-configuration at `AppModule`! 
-
-Set `registerApplicationCommands` to **true** or **Guild ID**, whichever you want, like here:
-
-```typescript
-import { NecordModule } from 'necord';
-import { Module } from '@nestjs/common';
-import { Intents } from 'discord.js';
-
-@Module({
-    imports: [
-        NecordModule.forRoot({
-            token: process.env.DISCORD_TOKEN,
-            registerApplicationCommands: process.env.NODE_ENV === 'DEVELOPMENT' ? 'DEV_GUILD_ID' : true,
-            intents: [Intents.FLAGS.GUILDS, Intents.FLAGS.GUILD_MESSAGES, Intents.FLAGS.DIRECT_MESSAGES]
-        })
-    ],
-    providers: [...]
-})
-export class AppModule {}
-```
 
 ## Permissions
 TODO, use [Nest Guards](https://docs.nestjs.com/guards) instead [Discord Permissions](https://docs.nestjs.com/guards)
