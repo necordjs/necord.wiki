@@ -77,6 +77,7 @@ export class UtilsCommands {
 ```
 
 After the registration commands, the bot will process `/utils ping` and `/utils string length` commands, like here:
+
 ![Commands](https://i.imgur.com/SmljfJH.png)
 
 ## Options
