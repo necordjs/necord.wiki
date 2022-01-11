@@ -71,6 +71,8 @@ npm un @nestjs/platform-express @types/express
 
 ## Validation (WIP)
 
+## Debugging (WIP)
+
 ## ContextOf (WIP)
 
 ## Application Registry (WIP)
