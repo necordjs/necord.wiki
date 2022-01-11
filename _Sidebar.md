@@ -9,9 +9,12 @@
 
 ### Interactions
 * [Slash Commands](https://github.com/SocketSomeone/necord/wiki/Slash-Commands)
-  * Permissions
-  * Options
-  * Autocomplete
+  * [Global Commands](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#global-commands)
+  * [Guild Commands](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#guild-commands)
+  * [Groups](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#groups)
+  * [Options](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#command-options)
+  * [Autocomplete](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#autocomplete)
+  * [Permissions (WIP)](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#permissions-wip)
 * [Context Menus](https://github.com/SocketSomeone/necord/wiki/Context-Menus)
   * User Command
   * Message Command
