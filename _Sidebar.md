@@ -11,21 +11,21 @@
   * [Guild Commands](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#guild-commands)
   * [Groups](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#groups)
   * [Options](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#command-options)
-  * [Autocomplete](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#autocomplete)
+  * [Autocomplete (WIP)](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#autocomplete)
   * [Permissions (WIP)](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#permissions-wip)
 * [Context Menus](https://github.com/SocketSomeone/necord/wiki/Context-Menus)
-  * User Command
-  * Message Command
+  * [User Command](https://github.com/SocketSomeone/necord/wiki/Context-Menus#user-commands)
+  * [Message Command](https://github.com/SocketSomeone/necord/wiki/Context-Menus#message-commands)
 * [Message Components](https://github.com/SocketSomeone/necord/wiki/Message-Components)
-  * Button
-  * Select Menu
+  * [Button](https://github.com/SocketSomeone/necord/wiki/Message-Components#button)
+  * [Select Menu](https://github.com/SocketSomeone/necord/wiki/Message-Components#select-menu)
 
 ### Techniques
 * [Async Configuration](https://github.com/SocketSomeone/necord/wiki/Techniques#async-configuration)
 * [Standalone Application](https://github.com/SocketSomeone/necord/wiki/Techniques#standalone-applications)
-* [ContextOf]()
-* [Necord Registry](https://github.com/SocketSomeone/necord/wiki/Techniques#necord-registry)
-* [Sharding](https://github.com/SocketSomeone/necord/wiki/Techniques#sharding)
+* [Validation (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#validation-wip)
+* [ContextOf (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#contextof-wip)
+* [Registry (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#application-registry-wip)
 
 ## Contributing
 * [Contributing](https://github.com/SocketSomeone/necord/blob/master/.github/CONTRIBUTING.md)
