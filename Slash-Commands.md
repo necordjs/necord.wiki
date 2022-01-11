@@ -64,16 +64,16 @@ export class AppCommands {
 
 List of all built-in option decorators:
 
-| Decorator         | Return type               |
-|-------------------|---------------------------|
-| StringOption      | `string`                    |
-| NumberOption      | `number`                    |
-| IntegerOption     | `number`                    |
-| BooleanOption     | `boolean`                   |
-| UserOption        | `User`                      |
-| MemberOption      | `GuildMember`               |
-| ChannelOption     | `Channel`                   |
-| RoleOption        | `Role`                      |
+| Decorator         | Return                        |
+|-------------------|-------------------------------|
+| StringOption      | `string`                      |
+| NumberOption      | `number`                      |
+| IntegerOption     | `number`                      |
+| BooleanOption     | `boolean`                     |
+| UserOption        | `User`                        |
+| MemberOption      | `GuildMember`                 |
+| ChannelOption     | `Channel`                     |
+| RoleOption        | `Role`                        |
 | MentionableOption | `GuildMember`, `User`, `Role `|
 
 ## Groups
