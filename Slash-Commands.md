@@ -50,6 +50,9 @@ export class AppCommands {
 ```
 > You can use decorator on both method and class.
 
+## Permissions (WIP)
+Use [Nest Guards](https://docs.nestjs.com/guards) until its done
+
 ## Groups
 > **💡 TIP**
 >
@@ -128,6 +131,3 @@ List of all built-in option decorators:
 
 ## Autocomplete
 TODO
-
-## Permissions (WIP)
-Use [Nest Guards](https://docs.nestjs.com/guards) until its done
