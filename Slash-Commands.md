@@ -2,7 +2,7 @@
 >
 > Global commands are cached for one hour. New global commands will fan out slowly across all guilds and will only be guaranteed to be updated after an hour. Guild commands update instantly. As such, we recommend you use guild-based commands during development and publish them to global commands when they're ready for public use.
 >
-> [Read more about Guild decorator](/)
+> [Read more about @Guilds](/)
 
 **Slash Commands** are the new, exciting way to build and interact with bots on **Discord**. With Slash Commands, all you have to do is type `/` and you're ready to use your favorite bot. You can easily see all the commands a bot has, and validation and error handling help you get the command right the first time.
 
