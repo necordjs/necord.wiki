@@ -28,9 +28,12 @@ export class AppCommands {
 
 ## Guild Commands
 
-Add to your Slash Command, Context Menu `@Guilds` decorator for a special guilds only.
+> **💡 TIP**
+>
+> This decorator is best used in development.
 
-**This decorator is best used in development.**
+
+Add to your Slash Command, Context Menu `@Guilds` decorator for a special guilds only.
 
 ```typescript
 import { Injectable } from '@nestjs/common';
@@ -46,6 +49,7 @@ export class AppCommands {
     }
 }
 ```
+> You can use decorator on both method and class.
 
 ## Groups
 
