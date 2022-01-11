@@ -69,10 +69,8 @@ All that remains is to remove unused dependencies:
 npm un @nestjs/platform-express @types/express
 ```
 
-## Necord Registry
+## ContextOf (WIP)
 
-## Options validation
-WIP
+## Application Registry (WIP)
 
-## Sharding
-WIP
+## Validation (WIP)
