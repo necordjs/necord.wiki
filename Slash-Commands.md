@@ -52,7 +52,8 @@ export class AppCommands {
 > You can use decorator on both method and class.
 
 ## Groups
-
+> **💡 TIP**
+>
 > For those developers looking to make more organized and complex groups of commands, look no further than subgroups and groups.
 
 Use `SlashGroup` decorators on class-level `(Group)` and method-level `(SubGroup)`:
