@@ -2,16 +2,13 @@
 >
 > Global commands are cached for one hour. New global commands will fan out slowly across all guilds and will only be guaranteed to be updated after an hour. Guild commands update instantly. As such, we recommend you use guild-based commands during development and publish them to global commands when they're ready for public use.
 >
-> [Read more about @Guilds](/)
+> [Read more about @Guilds](#guild-commands)
 
 **Slash Commands** are the new, exciting way to build and interact with bots on **Discord**. With Slash Commands, all you have to do is type `/` and you're ready to use your favorite bot. You can easily see all the commands a bot has, and validation and error handling help you get the command right the first time.
 
 ![Slash Commands](https://miro.medium.com/max/700/0*Q5CzShKq5zm3kzcv.png)
 
-
 ## Global Commands
-
-
 
 Create `app.commands.ts` file and add method with `SlashCommand` decorator.
 
@@ -30,6 +27,25 @@ export class AppCommands {
 ```
 
 ## Guild Commands
+
+Add to your Slash Command, Context Menu `@Guilds` decorator for a special guilds only.
+
+**This decorator is best used in development.**
+
+```typescript
+import { Injectable } from '@nestjs/common';
+import { Context, SlashCommand } from 'necord';
+import { CommandInteraction } from 'discord.js';
+
+@Injectable()
+export class AppCommands {
+    @Guilds([process.env.DEV_GUILD])
+    @SlashCommand('ping', 'Ping-Pong Command')
+    public async onPing(@Context() [interaction]: [CommandInteraction]) {
+        return interaction.reply({ content: 'Pong!' });
+    }
+}
+```
 
 ## Groups
 
@@ -55,7 +71,7 @@ export class UtilsCommands {
 }
 ```
 
-## Command Options
+## Options
 
 Use the option decorator to define a parameter in a slash command, let's create the `LengthDto` class:
 
