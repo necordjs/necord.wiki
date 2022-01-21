@@ -47,7 +47,8 @@ $ pnpm add necord discord.js
 
 > **💡 TIP**
 >
-> Global commands are cached for one hour. New global commands will fan out slowly across all guilds and will only be guaranteed to be updated after an hour. Guild commands update instantly. As such, we recommend you use guild-based commands during development and publish them to global commands when they're ready for public use. Use `development` property for register guild-based commands when you need dev enviroment.
+> Global commands are cached for one hour. New global commands will fan out slowly across all guilds and will only be guaranteed to be updated after an hour. Guild commands update instantly. As such, we recommend you use guild-based commands during development and publish them to global commands when they're ready for public use. Use `development` property for register guild-based commands when you need dev enviroment.  
+> Note that the `development` key will only be apply to commands with no `@Guilds` decorator: If a command already has a guild registered, this will _not_ replace it.
 >
 
 Once the installation process is complete, we can import the `NecordModule` into the root `AppModule`:
