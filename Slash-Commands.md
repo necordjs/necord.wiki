@@ -5,9 +5,9 @@
 ## Global Commands
 > **💡 TIP**
 >
-> Global commands are cached for one hour. New global commands will fan out slowly across all guilds and will only be guaranteed to be updated after an hour. Guild commands update instantly. As such, we recommend you use guild-based commands during development and publish them to global commands when they're ready for public use.
+> Global commands are cached for one hour. New global commands will fan out slowly across all guilds and will only be guaranteed to be updated after an hour. Guild commands update instantly. As such, we recommend you use guild-based commands during development and publish them to global commands when they're ready for public use. For development mode use `development` property when you register `NecordModule`
 >
-> [Read more about guild-based commands](#guild-commands)
+> [Read more about dev-mode configuration](https://github.com/SocketSomeone/necord/wiki/Overview#module-configuration)
 
 Create `app.commands.ts` file and add method with `SlashCommand` decorator.
 
@@ -26,11 +26,6 @@ export class AppCommands {
 ```
 
 ## Guild Commands
-
-> **💡 TIP**
->
-> For development mode use `development` property when you register `NecordModule`
-
 
 Add to your Slash Command, Context Menu `@Guilds` decorator for a special guilds only.
 
