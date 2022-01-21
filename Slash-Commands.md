@@ -29,7 +29,7 @@ export class AppCommands {
 
 > **💡 TIP**
 >
-> This decorator is best used in development.
+> For development mode use `development` property when you register `NecordModule`
 
 
 Add to your Slash Command, Context Menu `@Guilds` decorator for a special guilds only.
