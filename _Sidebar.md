@@ -12,7 +12,6 @@
   * [Options](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#command-options)
   * [Autocomplete (WIP)](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#autocomplete)
   * [Groups](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#groups)
-  * [Permissions (WIP)](https://github.com/SocketSomeone/necord/wiki/Slash-Commands#permissions-wip)
 * [Context Menus](https://github.com/SocketSomeone/necord/wiki/Context-Menus)
   * [User Command](https://github.com/SocketSomeone/necord/wiki/Context-Menus#user-commands)
   * [Message Command](https://github.com/SocketSomeone/necord/wiki/Context-Menus#message-commands)
