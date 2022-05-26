@@ -17,11 +17,3 @@
 * [Message Components](https://github.com/SocketSomeone/necord/wiki/Message-Components)
   * [Button](https://github.com/SocketSomeone/necord/wiki/Message-Components#button)
   * [Select Menu](https://github.com/SocketSomeone/necord/wiki/Message-Components#select-menu)
-
-### Techniques
-* [Async Configuration](https://github.com/SocketSomeone/necord/wiki/Techniques#async-configuration)
-* [Standalone Application](https://github.com/SocketSomeone/necord/wiki/Techniques#standalone-applications)
-* [Validation (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#validation-wip)
-* [Debugging (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#debugging-wip)
-* [ContextOf (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#contextof-wip)
-* [Registry (WIP)](https://github.com/SocketSomeone/necord/wiki/Techniques#application-registry-wip)
