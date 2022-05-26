@@ -1,6 +1,5 @@
 ## Introduction
 * [Home](https://github.com/SocketSomeone/necord/wiki)
-* [List of Events (WIP)]()
 
 
 ### Interactions
